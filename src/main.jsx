@@ -32,7 +32,7 @@ const router = createBrowserRouter([
         index: true
       },
       {
-        path: "/shop",
+        path: "shop",
         element: <Shop />,
         children: [
           {
@@ -40,21 +40,21 @@ const router = createBrowserRouter([
             index: true
           },
           {
-            path: "/cart",
+            path: "cart",
             element: <Cart />,
           },
           {
-            path: "/product",
+            path: "product",
             element: <Product />,
           },
           {
-            path: "/checkout",
+            path: "checkout",
             element: <Checkout />,
           },
         ]
       },
       {
-        path: "/account",
+        path: "account",
         element: <Account />
       }
     ]
@@ -64,6 +64,6 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <Provider store={store}>
-    <RouterProvider router={router} />,
+    <RouterProvider router={router} />
   </Provider>
 )
