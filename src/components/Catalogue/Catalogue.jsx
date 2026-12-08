@@ -1,7 +1,10 @@
+import ProductShop from "../Product/ProductShop/ProductShop"
+import { useState } from 'react'
 
 const Catalogue = () => {
-    const items = [
+    const [items, setItems] = useState([
         {
+            id: 1,
             name: "Product 1",
             price: 10,
             prodTime: 1,
@@ -12,6 +15,7 @@ const Catalogue = () => {
             categories: ["placeholder", "test"]
         },
         {
+            id: 2,
             name: "Product 2",
             price: 5,
             prodTime: 2,
@@ -21,13 +25,16 @@ const Catalogue = () => {
             preview: "link to img",
             categories: ["placeholder", "test"]
         }
-    ]
+    ])
 
-    
+    let productArray = <ProductShop/>
 
     return(
         <div className='Catalogue'>
             Catalogue
+            <div className="ProductsContainer">
+                {productArray}
+            </div>
         </div>
     )
 
