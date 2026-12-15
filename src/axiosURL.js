@@ -3,6 +3,6 @@
 import axios from "axios"
 
 // point to server for HTTP Requests
-const instance = axios.create({baseURL:"http://localhost:3100"});
+const instance = axios.create({baseURL:"http://localhost:3030"});
 
 export default instance;
