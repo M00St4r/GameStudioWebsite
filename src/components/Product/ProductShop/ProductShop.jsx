@@ -1,15 +1,13 @@
-import instance from "../../../axiosURL";
+// const response = await axios.get("/shop/articles");
 
-const response = await instance.get("/articles");
-
-console.log(response.data);
+// console.log(response.data);
 
 // pass product data using props
 const ProductShop = (props) => {
-    
-    return(
+    return (
         <div className='Product'>
-            ProductShop
+            <img src={props.image} alt="" />
+            {props.name}
         </div>
     )
 
